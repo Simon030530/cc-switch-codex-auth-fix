@@ -1,0 +1,8 @@
+*.db
+*.sqlite
+*.sqlite3
+auth.json
+**/auth.json
+*.log
+backups/
+.env
